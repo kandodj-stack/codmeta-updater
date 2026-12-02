@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": 21,
+  "release": 22,
   "mw4": {
-    "buildCheckedAt": "2026-11-27",
+    "buildCheckedAt": "2026-12-02",
     "catalogCheckedAt": "2026-11-07",
     "catalog": [
       {
@@ -466,120 +466,28 @@
           [
             "Volata",
             "FSS IS300",
-            4
+            3
           ],
           [
             "Sottocanna",
-            "FSS FIRELINE GRIP",
-            38
+            "FSS TAC90 GRIP",
+            16
           ],
           [
             "Impugnatura posteriore",
-            "ZLR PHASE GRIP",
-            55
+            "SCHLAGER STB GRIP",
+            21
           ],
           [
             "Calcio",
-            "ZLR ASP50 STOCK",
-            44
+            "DEMO HVR2 STOCK",
+            5
           ],
           [
             "Laser",
             "SA LAZ-500",
-            24
+            23
           ]
-        ],
-        "alternatives": [
-          {
-            "buildType": "Low Level",
-            "attachments": [
-              [
-                "Ottica",
-                "SLIMLINE ELITE",
-                13
-              ],
-              [
-                "Volata",
-                "FSS IS300",
-                4
-              ],
-              [
-                "Calcio",
-                "PF1 FIXED STOCK",
-                14
-              ],
-              [
-                "Laser",
-                "SZ GEN.6 PEQ",
-                2
-              ],
-              [
-                "Munizioni",
-                "5.56 NATO OVERPRESSURED",
-                3
-              ]
-            ]
-          },
-          {
-            "buildType": "Mobility",
-            "attachments": [
-              [
-                "Volata",
-                "CORVUS LVL-40",
-                53
-              ],
-              [
-                "Canna",
-                "FT CANNONADE 7\"",
-                7
-              ],
-              [
-                "Impugnatura posteriore",
-                "ZLR PHASE GRIP",
-                55
-              ],
-              [
-                "Calcio",
-                "ZLR ASP50 STOCK",
-                44
-              ],
-              [
-                "Laser",
-                "SZ GEN.6 PEQ",
-                2
-              ]
-            ]
-          },
-          {
-            "buildType": "Low Recoil",
-            "attachments": [
-              [
-                "Volata",
-                "CORVUS LVL-40",
-                53
-              ],
-              [
-                "Canna",
-                "16\" HIGHMARK BARREL",
-                18
-              ],
-              [
-                "Sottocanna",
-                "FSS FIRELINE GRIP",
-                38
-              ],
-              [
-                "Impugnatura posteriore",
-                "BRACE DX GRIP",
-                10
-              ],
-              [
-                "Calcio",
-                "PF1 FIXED STOCK",
-                14
-              ]
-            ]
-          }
         ]
       },
       "MOSIN-NAGANT": {
@@ -785,65 +693,33 @@
         "category": "Fucili d’assalto",
         "slug": "kastov-762",
         "tier": "A",
-        "buildType": "Mobility",
+        "buildType": "Versatile",
         "attachments": [
           [
             "Ottica",
             "CRONEN ZERO-K",
-            35
+            33
           ],
           [
             "Volata",
             "FT HYPERPORT 408",
-            16
+            15
           ],
           [
-            "Canna",
-            "TT 414-R HIGHTAC",
-            2
+            "Sottocanna",
+            "FSS TAC90 GRIP",
+            44
           ],
           [
             "Calcio",
-            "KASTOV DOGFIGHTER 27",
-            42
+            "KASTOV RIDGEWOOD 7",
+            4
           ],
           [
             "Laser",
             "SCHLAGER VISIV-5",
-            30
+            29
           ]
-        ],
-        "alternatives": [
-          {
-            "buildType": "Low Recoil",
-            "attachments": [
-              [
-                "Ottica",
-                "CRONEN ZERO-K",
-                35
-              ],
-              [
-                "Volata",
-                "FT HYPERPORT 408",
-                16
-              ],
-              [
-                "Canna",
-                "HAEBANG MT-414MM",
-                14
-              ],
-              [
-                "Sottocanna",
-                "FSS FIRELINE GRIP",
-                3
-              ],
-              [
-                "Calcio",
-                "SPETSNAZ S10 STOCK",
-                19
-              ]
-            ]
-          }
         ]
       },
       "PATRIOT XMR": {
@@ -890,27 +766,27 @@
           [
             "Volata",
             "EXP FORAGE-HVY",
-            35
+            32
           ],
           [
             "Sottocanna",
             "CQC STOP",
-            28
+            20
           ],
           [
             "Caricatore",
             "40 ROUND MAG",
-            17
+            6
           ],
           [
             "Calcio",
             "XRK SLIGHT STOCK",
-            26
+            18
           ],
           [
             "Laser",
             "SA LAZ-500",
-            40
+            39
           ]
         ]
       },

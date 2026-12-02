@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 42,
+  "release": 43,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "02 DIC · WARZONE / MW4",
+      "text": "Meta Warzone WZStats del 2 dicembre: classifica Battle Royale invariata (stesse 23 armi, stesso tier Meta, stesse posizioni per ruolo). Cambiano le build Battle Royale di M4 (calcio Demo HVR2 al posto del calcio fisso PF1) e CSG-35 (impugnatura Matuzek Fire-Pro al posto del CQC Stop) e i livelli di sblocco della build del Kastov 762. In Multigiocatore MW4 (classifica del 1° dicembre invariata) cambiano la build Versatile dell’M4, il Kastov 762 che torna «Versatile» senza Apex e i livelli della CSG-35. Hyeon Burst ancora solo con build Apex. Classifiche e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "30 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 30 novembre: la FiNN LMG sale al 18° posto (9ª tra le armi a lunga distanza), davanti ad APOC-338 e Oden; entra in classifica il Type 73 (21°) con la sua build Battle Royale «Lunga distanza», ed esce il Signal 50. Tier Meta invariato. Le altre build Battle Royale sono invariate; Hyeon Burst ancora solo con build Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "13 NOV · MW4 PATCH",
       "text": "Aggiornamento MW4 del 13 novembre, solo Multigiocatore: meno flinch per fucili d’assalto, mitragliette, mitragliatrici leggere e pistole e portata maggiore per quasi tutti i fucili d’assalto e le mitragliette (M4 +26%, Wz.55 Striga +22%, PPSh-41 +24%); Mosin-Nagant con portata del danno massimo ridotta del 63%; mira assistita disattivata attraverso il fumo. Le note Warzone non riportano queste modifiche.",
       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
-    },
-    {
-      "tag": "13 NOV · WARZONE",
-      "text": "Meta Warzone WZStats del 13 novembre: le prime 23 armi restano nello stesso ordine, con le stesse cinque nel tier Meta. Nuova build Battle Royale «Lunga distanza» della FiNN LMG (20ª): ottica SZ Helios olografico, volata FSS IS300, canna TA Sustain-99 20\", impugnatura Schlager KM60-G e munizioni 5,56 NATO alta velocità. Classifica e build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it"
     }
   ],
   "news": {
@@ -291,12 +291,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 30 NOV 2026",
-    "checked": "30 NOV 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 02 DIC 2026",
+    "checked": "02 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 30 novembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "30 NOV 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 30 NOVEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 2 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "02 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 2 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
@@ -629,33 +629,33 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "68",
-        "updated": "07 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 7 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "updated": "02 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 2 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
             "name": "Locus PX3 alternabile",
-            "unlock": "Livello 20"
+            "unlock": "Livello 19"
           },
           {
             "slot": "VOLATA",
             "name": "Gauge-12 Mono",
-            "unlock": "Livello 34"
+            "unlock": "Livello 31"
           },
           {
             "slot": "CANNA",
             "name": "Haebang MT-414 mm",
-            "unlock": "Livello 14"
+            "unlock": "Livello 13"
           },
           {
             "slot": "CARICATORE",
             "name": "Caricatore da 45 colpi 7,62",
-            "unlock": "Livello 10"
+            "unlock": "Livello 9"
           },
           {
             "slot": "CALCIO",
             "name": "Hanbit Blitz V.9",
-            "unlock": "Livello 67"
+            "unlock": "Livello 63"
           }
         ]
       },
@@ -707,33 +707,33 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "72",
-        "updated": "07 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 7 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "updated": "02 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 2 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
             "name": "Locus PX3 alternabile",
-            "unlock": "Livello 46"
+            "unlock": "Livello 45"
           },
           {
             "slot": "VOLATA",
             "name": "FSS IS300",
-            "unlock": "Livello 4"
+            "unlock": "Livello 3"
           },
           {
             "slot": "CANNA",
             "name": "16\" Highmark Barrel",
-            "unlock": "Livello 18"
+            "unlock": "Livello 17"
           },
           {
             "slot": "CARICATORE",
             "name": "Tamburo 60 colpi",
-            "unlock": "Livello 39"
+            "unlock": "Livello 38"
           },
           {
             "slot": "CALCIO",
-            "name": "Calcio fisso PF1",
-            "unlock": "Livello 14"
+            "name": "Calcio Demo HVR2",
+            "unlock": "Livello 5"
           }
         ]
       },
@@ -746,33 +746,33 @@
         "buildType": "Corta distanza",
         "origin": "MW4",
         "maxLevel": "43",
-        "updated": "07 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 7 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "updated": "02 DIC 2026",
+        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 2 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "VOLATA",
             "name": "EXP Forage-Hvy",
-            "unlock": "Livello 35"
-          },
-          {
-            "slot": "SOTTOCANNA",
-            "name": "CQC Stop",
-            "unlock": "Livello 28"
+            "unlock": "Livello 32"
           },
           {
             "slot": "CARICATORE",
-            "name": "40 Round Mag",
-            "unlock": "Livello 17"
+            "name": "Caricatore da 40 colpi",
+            "unlock": "Livello 6"
+          },
+          {
+            "slot": "IMPUGNATURA",
+            "name": "Matuzek Fire-Pro",
+            "unlock": "Livello 38"
           },
           {
             "slot": "CALCIO",
-            "name": "XRK Slight Stock",
-            "unlock": "Livello 26"
+            "name": "Calcio leggero XRK",
+            "unlock": "Livello 18"
           },
           {
             "slot": "LASER",
             "name": "SA Laz-500",
-            "unlock": "Livello 40"
+            "unlock": "Livello 39"
           }
         ]
       },
