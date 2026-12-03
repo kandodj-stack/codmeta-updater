@@ -1,10 +1,25 @@
 {
   "schemaVersion": 1,
-  "release": 43,
+  "release": 44,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "03 DIC · WARZONE / MW4",
+      "text": "Build WZStats ricontrollate il 3 dicembre, dopo la Stagione 1 Reloaded: classifica Warzone (2 dicembre) e classifica Multigiocatore MW4 (3 dicembre) invariate. Warzone: nuova build Battle Royale dell’APOC-338 (ottica Locus PX3 alternabile e impugnatura Bruen Renegade al posto di SZ Helios e calcio EXP ARC-7); livelli aggiornati per Astaroth .57, Oden e Krait P68. MW4 Multigiocatore: nuova build dell’APOC-338 (SZ Prima-4 Dot e calcio EXP Exodus-338), Hyeon Burst con la build «Non Apex» al posto della «Burst», livelli aggiornati per l’Astaroth .57. Hyeon Burst in Warzone ancora solo con build Apex. Classifiche e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
+    {
+      "tag": "02 DIC · WARZONE PATCH",
+      "text": "Note ufficiali Raven del 2 dicembre per la Stagione 1 Reloaded di Warzone: nerf a Cronen Osprey e ISO Nightshade, Wz.55 Striga leggermente ridimensionata; più portata e meno rinculo per Axion, PPSh-41 e CSG-35, meno rinculo per Patriot XMR; mira più rapida per Astaroth .57 e KG-7 Vulcan. Nuovi JAK 12 e ZLR Talonhawk con il pass evento War on Christmas.",
+      "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
+    },
+    {
+      "tag": "02 DIC · MW4 PATCH",
+      "text": "Stagione 1 Reloaded di Modern Warfare 4 (note ufficiali del 2 dicembre): mappe 6v6 Ministry e Overflow, modalità Counter Attack, fucile a pompa JAK 12, ascia ZLR Talonhawk e Apex M16 per l’M4 con il pass evento War on Christmas. In Multigiocatore più portata per Axion, Hyeon Burst, CSG-35, X-58 Nyx e Rezi 12; Mosin-Nagant e Oris 8.6 con meno portata.",
+      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+    },
     {
       "tag": "02 DIC · WARZONE / MW4",
       "text": "Meta Warzone WZStats del 2 dicembre: classifica Battle Royale invariata (stesse 23 armi, stesso tier Meta, stesse posizioni per ruolo). Cambiano le build Battle Royale di M4 (calcio Demo HVR2 al posto del calcio fisso PF1) e CSG-35 (impugnatura Matuzek Fire-Pro al posto del CQC Stop) e i livelli di sblocco della build del Kastov 762. In Multigiocatore MW4 (classifica del 1° dicembre invariata) cambiano la build Versatile dell’M4, il Kastov 762 che torna «Versatile» senza Apex e i livelli della CSG-35. Hyeon Burst ancora solo con build Apex. Classifiche e build indipendenti, non ufficiali Activision.",
@@ -89,27 +104,30 @@
       "tag": "15 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 15 novembre: le prime 23 armi restano nello stesso ordine, con le stesse cinque nel tier Meta (Cronen Osprey, Iso Nightshade, Han 86, VEL 46, Mosin-Nagant). Le 21 build Battle Royale pubblicate sono invariate; mancano ancora Hyeon Burst (solo build Apex) e Cronen Squall (dati incompleti). Classifica e build indipendenti, non ufficiali Activision.",
       "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "12 NOV · WARZONE PATCH",
-      "text": "Aggiornamento Warzone del 12 novembre: mira assistita disattivata quando si spara attraverso il fumo di granate fumogene e Smoke Wall; corretti il gettone Prestigio del percorso classico, i progressi delle sfide POI di Zodiac, il riflesso da cecchino dell’ottica Schlager Indigo-RF e il Battle Pass «In corso» al livello massimo. Nessuna modifica di bilanciamento armi.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes"
-    },
-    {
-      "tag": "14 NOV · MW4",
-      "text": "Meta MW4 Multigiocatore WZStats del 14 novembre: classifica e tier invariati, con Cronen Osprey e Axion in testa. Dopo la patch del 13 novembre cambiano le build «Versatile» di Cronen Osprey (FSS IS300, FSS Tac90 Grip, A56 Stout, FT Stalwart MK2, SA Laz-500) e Axion (canna Matuzek S5-Brace, FSS Tac90 Grip, Matuzek Lockgrip, calcio TA Harrow, Schlager Visiv-5). Build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it/mw4/meta"
-    },
-    {
-      "tag": "13 NOV · MW4 PATCH",
-      "text": "Aggiornamento MW4 del 13 novembre, solo Multigiocatore: meno flinch per fucili d’assalto, mitragliette, mitragliatrici leggere e pistole e portata maggiore per quasi tutti i fucili d’assalto e le mitragliette (M4 +26%, Wz.55 Striga +22%, PPSh-41 +24%); Mosin-Nagant con portata del danno massimo ridotta del 63%; mira assistita disattivata attraverso il fumo. Le note Warzone non riportano queste modifiche.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
     }
   ],
   "news": {
     "title": "PATCH & NEWS · CONTROLLO 6 NOVEMBRE 2026",
     "subtitle": "Stagione 1 di MW4 e Warzone disponibile dal 6 novembre · note ufficiali MW4 e Warzone del 5 novembre",
     "items": [
+      {
+        "label": "02 DIC · WARZONE",
+        "title": "Stagione 1 Reloaded di Warzone: nerf a Cronen Osprey e ISO Nightshade",
+        "body": "Note ufficiali Raven Software del 2 dicembre. Cronen Osprey: danno massimo 31→30, medio 28→26, minimo 26→24, moltiplicatore testa 1,23→1,15, rinculo +8% e proiettile più lento (900→870 m/s). ISO Nightshade: danno massimo 34→32 e portata 14→12,52 m, danno medio 30→29 e portata 24→21,01 m, mira 175→185 ms. Wz.55 Striga: danno massimo 45→44, medio 41→39, portata media 22,99→21,51 m. Axion: portata media 54,99→59,99 m, danno minimo 30→32, rinculo ridotto, proiettile 880→900 m/s. PPSh-41: portata massima 10,01→11 m e media 19,99→20,98 m, rinculo ridotto, mira 210→200 ms. CSG-35: danno massimo 26→27, portata 11→11,48 m. Patriot XMR: rinculo ridotto (canna SO 898F 19\" con più controllo). VEL 46: moltiplicatori collo e torace alto 1→0,95. Astaroth .57: mira 693→658 ms; KG-7 Vulcan: mira 610→590 ms. Tutte le armi MW4: oscillazione in fuoco automatico −30% circa e flinch subito −20% circa. Nuovi JAK 12 (fucile a pompa automatico) e ZLR Talonhawk (corpo a corpo) con il pass evento War on Christmas, Apex M16 per l’M4 e JAK Barrage per il JAK 12; modalità Extreme Resurgence, Loaded Resurgence e Snipers and Launchers su Zodiac. Le build WZStats sono state ricontrollate il 3 dicembre.",
+        "link": {
+          "label": "NOTE UFFICIALI WARZONE ↗",
+          "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
+        }
+      },
+      {
+        "label": "02 DIC · MODERN WARFARE 4",
+        "title": "Stagione 1 Reloaded: Ministry, Overflow, JAK 12 e bilanciamento armi",
+        "body": "Note ufficiali Infinity Ward del 2 dicembre. Contenuti: mappe 6v6 Ministry e Overflow, modalità Counter Attack, playlist Hardcore della Stagione 1 Reloaded, sistema Specialist, opzione PvE per Hajin in DMZ, fucile a pompa JAK 12, ascia ZLR Talonhawk e Apex M16 per l’M4 (pass evento War on Christmas); otto skin bonus dopo il livello 100 del Battle Pass. Multigiocatore: Axion portata massima 24,89→29,21 m; Hyeon Burst portata 22,86→29,21 m e danno minimo 22→25 (Apex Hyeon Auto ridimensionato: danno massimo 34→31); Cronen Squall danno massimo 28→29 e testa 1,35→1,45; Oden testa 1,4→1,48; Patriot XMR testa 1,3→1,35; CSG-35 portata 11,18→12,7 m; X-58 Nyx portata 12,45→13,97 m; Rezi 12 e Warlord con più portata; Mosin-Nagant portata massima 43,18→40,64 m; Oris 8.6 21,59 m (era 22,61); Apex FiNN Adverse e Type 73 Assault potenziati. Correzioni a evento War on Christmas, hitmarker e indicatori di danno.",
+        "link": {
+          "label": "NOTE UFFICIALI MW4 ↗",
+          "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+        }
+      },
       {
         "label": "23 NOV · MODERN WARFARE 4",
         "title": "Patch del 23 novembre: evento del Ringraziamento e armi più lente a uccidere in DMZ",
@@ -259,16 +277,6 @@
         "label": "14 OTT · WARZONE · ACCESSORI E PROGRESSIONE",
         "title": "Warpath potenziato, Argus Lever rallentato",
         "body": "TR51 Para: Bolt Carrier Group ora migliora la cadenza del 6%. Sokol 545 Warpath Blitz Kit: bonus ADS 20→30 ms e sprint-to-fire 5→15 ms. M10 Breacher Argus Lever: tempo di riarmo 450→500 ms. Gremlin Procural Extended Mag: rimosse le modifiche a sprint-to-fire e tempo di ricarica indicate nelle note ufficiali. Corretti sfide Prestigio inattive, mirino MXR-17 con ANVL Conversion Barrel, selettori M34 Novaline/M8A1 e riduzione indesiderata della cadenza con l’accessorio Prestigio Mammoth. Nessun nuovo livello di sblocco indicato."
-      },
-      {
-        "label": "NOTE 14 OTT · BO7 MULTIPLAYER · ANNUNCIATE PER IL 15 OTT",
-        "title": "TR51 Para e VMP ridimensionate",
-        "body": "Treyarch annuncia il bilanciamento per il 15 ottobre: TR51 Para, danno massimo 43→40 e cadenza 625→588 RPM (conversione automatica esclusa); corretto Bolt Carrier Group, +6% cadenza. VMP: portata del danno massimo 20,3→13,5 m e rinculo visivo aumentato. REV-46: portata iniziale 14→15 m, moltiplicatore testa 1,28→1,3 e cambio calcio più rapido di 150 ms. Interventi anche su Gremlin, VST, Peacekeeper, shotgun e fucili tattici. Sono dati BO7 Multiplayer: non applicare questi valori alle build Warzone. Zombies ed Endgame ricevono soltanto le modifiche espressamente indicate dalla fonte."
-      },
-      {
-        "label": "7 OTT · WARZONE",
-        "title": "C4 più lento e meno droni rifornimento",
-        "body": "Il ritardo di detonazione del C4 passa da 0,05 a 0,2 secondi. Il limite di droni rifornimento simultanei scende da 13 a 11 in Battle Royale e da 8 a 7 in Resurgence. Aumenta leggermente la quota di casse riutilizzabili e diminuisce quella delle leggendarie. Corretti i danni degli elicotteri negli schianti e le espulsioni per inattività di giocatori attivi. Nessuna modifica ad armi, accessori o livelli di sblocco: questa patch non impone un riordino del meta."
       }
     ],
     "links": [
@@ -296,7 +304,7 @@
     "sourceUrl": "https://wzstats.gg/it",
     "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 2 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
     "currentBuildDate": "02 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 2 DICEMBRE",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 3 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
@@ -902,8 +910,8 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "54",
-        "updated": "06 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 6 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "updated": "03 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 3 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "VOLATA",
@@ -918,7 +926,7 @@
           {
             "slot": "CALCIO",
             "name": "Usenko V8-LKR",
-            "unlock": "Livello 3"
+            "unlock": "Livello 2"
           },
           {
             "slot": "LASER",
@@ -1058,13 +1066,13 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "56",
-        "updated": "27 NOV 2026",
-        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 27 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "updated": "03 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 3 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
-            "name": "SZ Helios olografico",
-            "unlock": "Livello 5"
+            "name": "Locus PX3 alternabile",
+            "unlock": "Livello 20"
           },
           {
             "slot": "VOLATA",
@@ -1077,14 +1085,14 @@
             "unlock": "Livello 3"
           },
           {
+            "slot": "SOTTOCANNA",
+            "name": "Impugnatura Bruen Renegade",
+            "unlock": "Livello 7"
+          },
+          {
             "slot": "IMPUGNATURA",
             "name": "Impugnatura FSS TCB-1",
             "unlock": "Livello 6"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Calcio EXP ARC-7",
-            "unlock": "Livello 46"
           }
         ]
       },
@@ -1097,28 +1105,28 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "65",
-        "updated": "06 NOV 2026",
-        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats (creata il 6 novembre 2026, pubblicata sul sito il 12 novembre). Livelli arma come indicati dalla fonte.",
+        "updated": "03 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, ricontrollata il 3 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
             "name": "SZ Lonewolf olografico",
-            "unlock": "Livello 15"
+            "unlock": "Livello 14"
           },
           {
             "slot": "VOLATA",
             "name": "TV Multical-77",
-            "unlock": "Livello 4"
+            "unlock": "Livello 3"
           },
           {
             "slot": "CANNA",
             "name": "Canna Rockfall-900",
-            "unlock": "Livello 5"
+            "unlock": "Livello 4"
           },
           {
             "slot": "CARICATORE",
             "name": "Caricatore da 30 colpi",
-            "unlock": "Livello 10"
+            "unlock": "Livello 9"
           },
           {
             "slot": "MUNIZIONI",
@@ -1175,13 +1183,13 @@
         "buildType": "Corta distanza",
         "origin": "MW4",
         "maxLevel": "38",
-        "updated": "06 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 6 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "updated": "03 DIC 2026",
+        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 3 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "VOLATA",
             "name": "SFO Proto-33",
-            "unlock": "Livello 29"
+            "unlock": "Livello 28"
           },
           {
             "slot": "CANNA",
@@ -1191,17 +1199,17 @@
           {
             "slot": "CARICATORE",
             "name": "20 Round Mag",
-            "unlock": "Livello 30"
+            "unlock": "Livello 29"
           },
           {
             "slot": "IMPUGNATURA",
             "name": "Shonay R-Wrap",
-            "unlock": "Livello 35"
+            "unlock": "Livello 34"
           },
           {
             "slot": "AZIONE GRILLETTO",
             "name": "P68 Tapper 9",
-            "unlock": "Livello 33"
+            "unlock": "Livello 32"
           }
         ]
       },

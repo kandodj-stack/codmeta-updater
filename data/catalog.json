@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "release": 22,
+  "release": 23,
   "mw4": {
-    "buildCheckedAt": "2026-12-02",
+    "buildCheckedAt": "2026-12-03",
     "catalogCheckedAt": "2026-11-07",
     "catalog": [
       {
@@ -563,27 +563,27 @@
         "category": "Fucili d’assalto",
         "slug": "hyeon-burst",
         "tier": "A",
-        "buildType": "Burst",
+        "buildType": "Non Apex",
         "attachments": [
           [
             "Volata",
-            "ZLR REVERB90",
-            19
-          ],
-          [
-            "Canna",
-            "MUGI INGOEM 558.8MM",
-            46
+            "FSS IS300",
+            66
           ],
           [
             "Sottocanna",
             "FSS TAC90 GRIP",
-            41
+            40
           ],
           [
             "Impugnatura posteriore",
-            "HYN-MEIPEUL",
-            8
+            "X-VECTOR 799 GRIP",
+            27
+          ],
+          [
+            "Calcio",
+            "HVY-80 STOCKPAD",
+            4
           ],
           [
             "Laser",
@@ -1134,17 +1134,17 @@
           [
             "Ottica",
             "SCHLAGER 7X",
-            9
+            8
           ],
           [
             "Volata",
             "FSS MOODKILLER",
-            5
+            4
           ],
           [
             "Canna",
             "FTAC CROSSWIND 30",
-            4
+            3
           ],
           [
             "Impugnatura posteriore",
@@ -1154,7 +1154,7 @@
           [
             "Calcio",
             "USENKO V8-LKR",
-            3
+            2
           ]
         ]
       },
@@ -1167,8 +1167,8 @@
         "attachments": [
           [
             "Ottica",
-            "SZ MICRO D-3",
-            10
+            "SZ PRIMA-4 DOT",
+            45
           ],
           [
             "Volata",
@@ -1182,8 +1182,8 @@
           ],
           [
             "Calcio",
-            "DEMO BAR-7 STOCK",
-            14
+            "EXP EXODUS-338 STOCK",
+            4
           ],
           [
             "Laser",
