@@ -1,10 +1,20 @@
 {
   "schemaVersion": 1,
-  "release": 44,
+  "release": 45,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "04 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 4 dicembre, la prima classifica dopo la Stagione 1 Reloaded: Axion sale al 1° posto (1ª a lunga distanza) e la CSG-35 al 2° (1ª a corta distanza); seguono Han 86, PPSh-41 e Wz.55 Striga. Il tier Meta passa a sette armi (con Mosin-Nagant e KG-7 Vulcan), mentre Cronen Osprey (8°) e ISO Nightshade (9°), colpiti dal nerf del 2 dicembre, scendono in fascia A. Stesse 23 armi; build Battle Royale invariate. Hyeon Burst ancora solo con build Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
+    {
+      "tag": "03 DIC · MW4 PATCH",
+      "text": "Aggiornamento ufficiale del 3 dicembre per Modern Warfare 4: corretti i premi doppi ai livelli 2 e 7 del Battle Pass, le classi con progetti in Scontro a fuoco e le statistiche delle canne del JAK 12; chiuso un exploit dell’accessorio Apex Razor dell’Oris 8.6 in Cerca e distruggi; correzioni DMZ. Nessuna modifica al bilanciamento delle armi.",
+      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+    },
     {
       "tag": "03 DIC · WARZONE / MW4",
       "text": "Build WZStats ricontrollate il 3 dicembre, dopo la Stagione 1 Reloaded: classifica Warzone (2 dicembre) e classifica Multigiocatore MW4 (3 dicembre) invariate. Warzone: nuova build Battle Royale dell’APOC-338 (ottica Locus PX3 alternabile e impugnatura Bruen Renegade al posto di SZ Helios e calcio EXP ARC-7); livelli aggiornati per Astaroth .57, Oden e Krait P68. MW4 Multigiocatore: nuova build dell’APOC-338 (SZ Prima-4 Dot e calcio EXP Exodus-338), Hyeon Burst con la build «Non Apex» al posto della «Burst», livelli aggiornati per l’Astaroth .57. Hyeon Burst in Warzone ancora solo con build Apex. Classifiche e build indipendenti, non ufficiali Activision.",
@@ -94,16 +104,6 @@
       "tag": "16 NOV · WARZONE PATCH",
       "text": "Aggiornamento Warzone del 16 novembre, solo correzioni: serie di vittorie in Grinding for Royalty, cerchi finali sull’acqua a Hajin, notifiche delle ricompense a metà partita, Ground Ops Safe Crack su Zodiac e segni di completamento delle sfide. Nessuna modifica di bilanciamento armi.",
       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes"
-    },
-    {
-      "tag": "16 NOV · WARZONE",
-      "text": "Meta Warzone WZStats del 16 novembre: la Wz.55 Striga sale dal 9° al 4° posto ed entra nel tier Meta (Cronen Osprey, Iso Nightshade, Han 86, Wz.55 Striga, Mosin-Nagant); la VEL 46 scende dal 4° al 7° posto in fascia A, la CSG-35 dal 7° al 9°. Le 21 build Battle Royale pubblicate sono invariate; mancano ancora Hyeon Burst (solo build Apex) e Cronen Squall (dati incompleti). Classifica e build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "15 NOV · WARZONE",
-      "text": "Meta Warzone WZStats del 15 novembre: le prime 23 armi restano nello stesso ordine, con le stesse cinque nel tier Meta (Cronen Osprey, Iso Nightshade, Han 86, VEL 46, Mosin-Nagant). Le 21 build Battle Royale pubblicate sono invariate; mancano ancora Hyeon Burst (solo build Apex) e Cronen Squall (dati incompleti). Classifica e build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it"
     }
   ],
   "news": {
@@ -299,32 +299,32 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 02 DIC 2026",
-    "checked": "02 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 04 DIC 2026",
+    "checked": "04 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 2 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "02 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 3 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 4 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "04 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 4 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
     "metaOrder": [
-      "CRONEN OSPREY",
-      "ISO NIGHTSHADE",
+      "AXION",
+      "CSG-35",
       "HAN 86",
+      "PPSH-41",
       "WZ.55 STRIGA",
       "MOSIN-NAGANT",
       "KG-7 VULCAN",
+      "CRONEN OSPREY",
+      "ISO NIGHTSHADE",
       "KASTOV 762",
       "VEL 46",
       "M4",
-      "CSG-35",
-      "AXION",
+      "PATRIOT XMR",
       "X-58 NYX",
-      "PPSH-41",
       "ASTAROTH .57",
       "HYEON BURST",
-      "PATRIOT XMR",
       "CRONEN SQUALL",
       "FINN LMG",
       "APOC-338",
@@ -334,22 +334,22 @@
       "REZI 12"
     ],
     "roleRanks": {
-      "CRONEN OSPREY": 1,
-      "ISO NIGHTSHADE": 1,
+      "AXION": 1,
+      "CSG-35": 1,
       "HAN 86": 2,
-      "WZ.55 STRIGA": 2,
+      "PPSH-41": 2,
+      "WZ.55 STRIGA": 3,
       "MOSIN-NAGANT": 1,
       "KG-7 VULCAN": 2,
-      "KASTOV 762": 3,
-      "VEL 46": 3,
-      "M4": 4,
-      "CSG-35": 4,
-      "AXION": 5,
-      "X-58 NYX": 5,
-      "PPSH-41": 6,
+      "CRONEN OSPREY": 3,
+      "ISO NIGHTSHADE": 4,
+      "KASTOV 762": 4,
+      "VEL 46": 5,
+      "M4": 5,
+      "PATRIOT XMR": 6,
+      "X-58 NYX": 6,
       "ASTAROTH .57": 3,
-      "HYEON BURST": 6,
-      "PATRIOT XMR": 7,
+      "HYEON BURST": 7,
       "CRONEN SQUALL": 8,
       "FINN LMG": 9,
       "APOC-338": 10,
@@ -360,9 +360,282 @@
     },
     "builds": [
       {
-        "name": "CRONEN OSPREY",
+        "name": "AXION",
         "rank": 1,
         "tier": "S",
+        "category": "FUCILE D'ASSALTO",
+        "role": "LUNGA DISTANZA",
+        "buildType": "Lunga distanza",
+        "origin": "MW4",
+        "maxLevel": "69",
+        "updated": "25 NOV 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, cambiata il 25 novembre 2026 (calcio TA Harrow al posto dell’impugnatura FSS TAC90; la pagina non mostra più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "OTTICA",
+            "name": "Locus PX3 alternabile",
+            "unlock": "Livello 20"
+          },
+          {
+            "slot": "VOLATA",
+            "name": "FSS IS300",
+            "unlock": "Livello 27"
+          },
+          {
+            "slot": "CANNA",
+            "name": "Cronen DC-Forge 40",
+            "unlock": "Livello 40"
+          },
+          {
+            "slot": "CARICATORE",
+            "name": "Caricatore da 40 colpi",
+            "unlock": "Livello 64"
+          },
+          {
+            "slot": "CALCIO",
+            "name": "Calcio TA Harrow",
+            "unlock": "Livello 1"
+          }
+        ]
+      },
+      {
+        "name": "CSG-35",
+        "rank": 2,
+        "tier": "S",
+        "category": "MITRAGLIETTA",
+        "role": "CORTA DISTANZA",
+        "buildType": "Corta distanza",
+        "origin": "MW4",
+        "maxLevel": "43",
+        "updated": "02 DIC 2026",
+        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 2 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "VOLATA",
+            "name": "EXP Forage-Hvy",
+            "unlock": "Livello 32"
+          },
+          {
+            "slot": "CARICATORE",
+            "name": "Caricatore da 40 colpi",
+            "unlock": "Livello 6"
+          },
+          {
+            "slot": "IMPUGNATURA",
+            "name": "Matuzek Fire-Pro",
+            "unlock": "Livello 38"
+          },
+          {
+            "slot": "CALCIO",
+            "name": "Calcio leggero XRK",
+            "unlock": "Livello 18"
+          },
+          {
+            "slot": "LASER",
+            "name": "SA Laz-500",
+            "unlock": "Livello 39"
+          }
+        ]
+      },
+      {
+        "name": "HAN 86",
+        "rank": 3,
+        "tier": "S",
+        "category": "FUCILE D'ASSALTO",
+        "role": "LUNGA DISTANZA",
+        "buildType": "Lunga distanza",
+        "origin": "MW4",
+        "maxLevel": "72",
+        "updated": "10 NOV 2026",
+        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 10 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "OTTICA",
+            "name": "Locus PX3 alternabile",
+            "unlock": "Livello 20"
+          },
+          {
+            "slot": "VOLATA",
+            "name": "FSS IS300",
+            "unlock": "Livello 6"
+          },
+          {
+            "slot": "CANNA",
+            "name": "Hanbit Lightning-7 465 mm",
+            "unlock": "Livello 18"
+          },
+          {
+            "slot": "CARICATORE",
+            "name": "Tamburo 60 colpi",
+            "unlock": "Livello 10"
+          },
+          {
+            "slot": "MUNIZIONI",
+            "name": "5,56 NATO alta velocità",
+            "unlock": "Livello 70"
+          }
+        ]
+      },
+      {
+        "name": "PPSH-41",
+        "rank": 4,
+        "tier": "S",
+        "category": "MITRAGLIETTA",
+        "role": "CORTA DISTANZA",
+        "buildType": "Corta distanza",
+        "origin": "MW4",
+        "maxLevel": "62",
+        "updated": "29 NOV 2026",
+        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 29 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "OTTICA",
+            "name": "ZLR Type C",
+            "unlock": "Livello 6"
+          },
+          {
+            "slot": "VOLATA",
+            "name": "Compensatore Full Port",
+            "unlock": "Livello 47"
+          },
+          {
+            "slot": "CANNA",
+            "name": "TT Banseok-24N",
+            "unlock": "Livello 48"
+          },
+          {
+            "slot": "SOTTOCANNA",
+            "name": "Impugnatura Mire-50 Tac",
+            "unlock": "Livello 51"
+          },
+          {
+            "slot": "CALCIO",
+            "name": "MT-L5 Jinhwa",
+            "unlock": "Livello 40"
+          }
+        ]
+      },
+      {
+        "name": "WZ.55 STRIGA",
+        "rank": 5,
+        "tier": "S",
+        "category": "MITRAGLIETTA",
+        "role": "CORTA DISTANZA",
+        "buildType": "Corta distanza",
+        "origin": "MW4",
+        "maxLevel": "60",
+        "updated": "29 NOV 2026",
+        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 29 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "VOLATA",
+            "name": "Compensatore Full Port",
+            "unlock": "Livello 3"
+          },
+          {
+            "slot": "CANNA",
+            "name": "GW Sender 500",
+            "unlock": "Livello 5"
+          },
+          {
+            "slot": "CARICATORE",
+            "name": "Caricatore a tamburo da 50 colpi",
+            "unlock": "Livello 49"
+          },
+          {
+            "slot": "IMPUGNATURA",
+            "name": "Impugnatura Matuzek 532-L",
+            "unlock": "Livello 15"
+          },
+          {
+            "slot": "CALCIO",
+            "name": "Calcio essenziale",
+            "unlock": "Livello 52"
+          }
+        ]
+      },
+      {
+        "name": "MOSIN-NAGANT",
+        "rank": 6,
+        "tier": "S",
+        "category": "FUCILE TATTICO",
+        "role": "LUNGA DISTANZA",
+        "buildType": "Lunga distanza",
+        "origin": "MW4",
+        "maxLevel": "69",
+        "updated": "06 NOV 2026",
+        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 6 novembre 2026). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "OTTICA",
+            "name": "Schlager 7x",
+            "unlock": "Livello 33"
+          },
+          {
+            "slot": "VOLATA",
+            "name": "FTAC Silent Recon",
+            "unlock": "Livello 34"
+          },
+          {
+            "slot": "CANNA",
+            "name": "Canna Mosin K025",
+            "unlock": "Livello 3"
+          },
+          {
+            "slot": "LASER",
+            "name": "XRK Clutch-LS",
+            "unlock": "Livello 20"
+          },
+          {
+            "slot": "MUNIZIONI",
+            "name": "7,62 x 54 mm R alta velocità",
+            "unlock": "Livello 18"
+          }
+        ]
+      },
+      {
+        "name": "KG-7 VULCAN",
+        "rank": 7,
+        "tier": "S",
+        "category": "FUCILE DI PRECISIONE",
+        "role": "CECCHINO",
+        "buildType": "Cecchino",
+        "origin": "MW4",
+        "maxLevel": "75",
+        "updated": "27 NOV 2026",
+        "note": "Build Warzone Battle Royale «Cecchino» consigliata da WZStats, ricontrollata il 27 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "attachments": [
+          {
+            "slot": "VOLATA",
+            "name": "Gauge-12 Mono",
+            "unlock": "Livello 31"
+          },
+          {
+            "slot": "CANNA",
+            "name": "Haebang RMT762 29\"",
+            "unlock": "Livello 42"
+          },
+          {
+            "slot": "CALCIO",
+            "name": "Bruen KG-7 Mk. IV",
+            "unlock": "Livello 26"
+          },
+          {
+            "slot": "LASER",
+            "name": "XRK Clutch-LS",
+            "unlock": "Livello 58"
+          },
+          {
+            "slot": "MUNIZIONI",
+            "name": "7,62 x 54 mm R alta velocità",
+            "unlock": "Livello 70"
+          }
+        ]
+      },
+      {
+        "name": "CRONEN OSPREY",
+        "rank": 8,
+        "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
         "buildType": "Lunga distanza",
@@ -435,8 +708,8 @@
       },
       {
         "name": "ISO NIGHTSHADE",
-        "rank": 2,
-        "tier": "S",
+        "rank": 9,
+        "tier": "A",
         "category": "MITRAGLIETTA",
         "role": "CORTA DISTANZA",
         "buildType": "Corta distanza",
@@ -473,164 +746,8 @@
         ]
       },
       {
-        "name": "HAN 86",
-        "rank": 3,
-        "tier": "S",
-        "category": "FUCILE D'ASSALTO",
-        "role": "LUNGA DISTANZA",
-        "buildType": "Lunga distanza",
-        "origin": "MW4",
-        "maxLevel": "72",
-        "updated": "10 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 10 novembre 2026). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "OTTICA",
-            "name": "Locus PX3 alternabile",
-            "unlock": "Livello 20"
-          },
-          {
-            "slot": "VOLATA",
-            "name": "FSS IS300",
-            "unlock": "Livello 6"
-          },
-          {
-            "slot": "CANNA",
-            "name": "Hanbit Lightning-7 465 mm",
-            "unlock": "Livello 18"
-          },
-          {
-            "slot": "CARICATORE",
-            "name": "Tamburo 60 colpi",
-            "unlock": "Livello 10"
-          },
-          {
-            "slot": "MUNIZIONI",
-            "name": "5,56 NATO alta velocità",
-            "unlock": "Livello 70"
-          }
-        ]
-      },
-      {
-        "name": "WZ.55 STRIGA",
-        "rank": 4,
-        "tier": "S",
-        "category": "MITRAGLIETTA",
-        "role": "CORTA DISTANZA",
-        "buildType": "Corta distanza",
-        "origin": "MW4",
-        "maxLevel": "60",
-        "updated": "29 NOV 2026",
-        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 29 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "VOLATA",
-            "name": "Compensatore Full Port",
-            "unlock": "Livello 3"
-          },
-          {
-            "slot": "CANNA",
-            "name": "GW Sender 500",
-            "unlock": "Livello 5"
-          },
-          {
-            "slot": "CARICATORE",
-            "name": "Caricatore a tamburo da 50 colpi",
-            "unlock": "Livello 49"
-          },
-          {
-            "slot": "IMPUGNATURA",
-            "name": "Impugnatura Matuzek 532-L",
-            "unlock": "Livello 15"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Calcio essenziale",
-            "unlock": "Livello 52"
-          }
-        ]
-      },
-      {
-        "name": "MOSIN-NAGANT",
-        "rank": 5,
-        "tier": "S",
-        "category": "FUCILE TATTICO",
-        "role": "LUNGA DISTANZA",
-        "buildType": "Lunga distanza",
-        "origin": "MW4",
-        "maxLevel": "69",
-        "updated": "06 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 6 novembre 2026). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "OTTICA",
-            "name": "Schlager 7x",
-            "unlock": "Livello 33"
-          },
-          {
-            "slot": "VOLATA",
-            "name": "FTAC Silent Recon",
-            "unlock": "Livello 34"
-          },
-          {
-            "slot": "CANNA",
-            "name": "Canna Mosin K025",
-            "unlock": "Livello 3"
-          },
-          {
-            "slot": "LASER",
-            "name": "XRK Clutch-LS",
-            "unlock": "Livello 20"
-          },
-          {
-            "slot": "MUNIZIONI",
-            "name": "7,62 x 54 mm R alta velocità",
-            "unlock": "Livello 18"
-          }
-        ]
-      },
-      {
-        "name": "KG-7 VULCAN",
-        "rank": 6,
-        "tier": "S",
-        "category": "FUCILE DI PRECISIONE",
-        "role": "CECCHINO",
-        "buildType": "Cecchino",
-        "origin": "MW4",
-        "maxLevel": "75",
-        "updated": "27 NOV 2026",
-        "note": "Build Warzone Battle Royale «Cecchino» consigliata da WZStats, ricontrollata il 27 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "VOLATA",
-            "name": "Gauge-12 Mono",
-            "unlock": "Livello 31"
-          },
-          {
-            "slot": "CANNA",
-            "name": "Haebang RMT762 29\"",
-            "unlock": "Livello 42"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Bruen KG-7 Mk. IV",
-            "unlock": "Livello 26"
-          },
-          {
-            "slot": "LASER",
-            "name": "XRK Clutch-LS",
-            "unlock": "Livello 58"
-          },
-          {
-            "slot": "MUNIZIONI",
-            "name": "7,62 x 54 mm R alta velocità",
-            "unlock": "Livello 70"
-          }
-        ]
-      },
-      {
         "name": "KASTOV 762",
-        "rank": 7,
+        "rank": 10,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
@@ -669,7 +786,7 @@
       },
       {
         "name": "VEL 46",
-        "rank": 8,
+        "rank": 11,
         "tier": "A",
         "category": "MITRAGLIETTA",
         "role": "CORTA DISTANZA",
@@ -708,7 +825,7 @@
       },
       {
         "name": "M4",
-        "rank": 9,
+        "rank": 12,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
@@ -746,86 +863,47 @@
         ]
       },
       {
-        "name": "CSG-35",
-        "rank": 10,
-        "tier": "A",
-        "category": "MITRAGLIETTA",
-        "role": "CORTA DISTANZA",
-        "buildType": "Corta distanza",
-        "origin": "MW4",
-        "maxLevel": "43",
-        "updated": "02 DIC 2026",
-        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 2 dicembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "VOLATA",
-            "name": "EXP Forage-Hvy",
-            "unlock": "Livello 32"
-          },
-          {
-            "slot": "CARICATORE",
-            "name": "Caricatore da 40 colpi",
-            "unlock": "Livello 6"
-          },
-          {
-            "slot": "IMPUGNATURA",
-            "name": "Matuzek Fire-Pro",
-            "unlock": "Livello 38"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Calcio leggero XRK",
-            "unlock": "Livello 18"
-          },
-          {
-            "slot": "LASER",
-            "name": "SA Laz-500",
-            "unlock": "Livello 39"
-          }
-        ]
-      },
-      {
-        "name": "AXION",
-        "rank": 11,
+        "name": "PATRIOT XMR",
+        "rank": 13,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
         "buildType": "Lunga distanza",
         "origin": "MW4",
-        "maxLevel": "69",
-        "updated": "25 NOV 2026",
-        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, cambiata il 25 novembre 2026 (calcio TA Harrow al posto dell’impugnatura FSS TAC90; la pagina non mostra più la data di creazione). Livelli arma come indicati dalla fonte.",
+        "maxLevel": "72",
+        "updated": "23 NOV 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats (aggiornata il 23 novembre 2026, ricontrollata sul sito il 27 novembre). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
             "name": "Locus PX3 alternabile",
-            "unlock": "Livello 20"
+            "unlock": "Livello 69"
           },
           {
             "slot": "VOLATA",
-            "name": "FSS IS300",
-            "unlock": "Livello 27"
+            "name": "EXP Undertow Gen. 2",
+            "unlock": "Livello 26"
           },
           {
             "slot": "CANNA",
-            "name": "Cronen DC-Forge 40",
-            "unlock": "Livello 40"
+            "name": "SO 898F 19\"",
+            "unlock": "Livello 61"
           },
           {
             "slot": "CARICATORE",
-            "name": "Caricatore da 40 colpi",
-            "unlock": "Livello 64"
+            "name": "Caricatore a tamburo da 50 colpi",
+            "unlock": "Livello 9"
           },
           {
             "slot": "CALCIO",
-            "name": "Calcio TA Harrow",
-            "unlock": "Livello 1"
+            "name": "Hanbit B56T-L9",
+            "unlock": "Livello 23"
           }
         ]
       },
       {
         "name": "X-58 NYX",
-        "rank": 12,
+        "rank": 14,
         "tier": "A",
         "category": "MITRAGLIETTA",
         "role": "CORTA DISTANZA",
@@ -863,47 +941,8 @@
         ]
       },
       {
-        "name": "PPSH-41",
-        "rank": 13,
-        "tier": "A",
-        "category": "MITRAGLIETTA",
-        "role": "CORTA DISTANZA",
-        "buildType": "Corta distanza",
-        "origin": "MW4",
-        "maxLevel": "62",
-        "updated": "29 NOV 2026",
-        "note": "Build Warzone Battle Royale «Corta distanza» consigliata da WZStats, ricontrollata il 29 novembre 2026 (la pagina non indica più la data di creazione). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "OTTICA",
-            "name": "ZLR Type C",
-            "unlock": "Livello 6"
-          },
-          {
-            "slot": "VOLATA",
-            "name": "Compensatore Full Port",
-            "unlock": "Livello 47"
-          },
-          {
-            "slot": "CANNA",
-            "name": "TT Banseok-24N",
-            "unlock": "Livello 48"
-          },
-          {
-            "slot": "SOTTOCANNA",
-            "name": "Impugnatura Mire-50 Tac",
-            "unlock": "Livello 51"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "MT-L5 Jinhwa",
-            "unlock": "Livello 40"
-          }
-        ]
-      },
-      {
         "name": "ASTAROTH .57",
-        "rank": 14,
+        "rank": 15,
         "tier": "A",
         "category": "FUCILE DI PRECISIONE",
         "role": "LUNGA DISTANZA",
@@ -937,45 +976,6 @@
             "slot": "MUNIZIONI",
             "name": ".57 Cal High Velocity",
             "unlock": "Livello 50"
-          }
-        ]
-      },
-      {
-        "name": "PATRIOT XMR",
-        "rank": 16,
-        "tier": "A",
-        "category": "FUCILE D'ASSALTO",
-        "role": "LUNGA DISTANZA",
-        "buildType": "Lunga distanza",
-        "origin": "MW4",
-        "maxLevel": "72",
-        "updated": "23 NOV 2026",
-        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats (aggiornata il 23 novembre 2026, ricontrollata sul sito il 27 novembre). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "OTTICA",
-            "name": "Locus PX3 alternabile",
-            "unlock": "Livello 69"
-          },
-          {
-            "slot": "VOLATA",
-            "name": "EXP Undertow Gen. 2",
-            "unlock": "Livello 26"
-          },
-          {
-            "slot": "CANNA",
-            "name": "SO 898F 19\"",
-            "unlock": "Livello 61"
-          },
-          {
-            "slot": "CARICATORE",
-            "name": "Caricatore a tamburo da 50 colpi",
-            "unlock": "Livello 9"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Hanbit B56T-L9",
-            "unlock": "Livello 23"
           }
         ]
       },
