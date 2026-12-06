@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 45,
+  "release": 46,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "06 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 6 dicembre: classifica Battle Royale invariata rispetto al 4 dicembre (stesse 23 armi e stesso ordine: Axion, CSG-35, Han 86, PPSh-41 e Wz.55 Striga in testa; tier Meta a sette armi). Nessuna build Battle Royale nuova; l’Hyeon Burst ha ancora solo la build Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "04 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 4 dicembre, la prima classifica dopo la Stagione 1 Reloaded: Axion sale al 1° posto (1ª a lunga distanza) e la CSG-35 al 2° (1ª a corta distanza); seguono Han 86, PPSh-41 e Wz.55 Striga. Il tier Meta passa a sette armi (con Mosin-Nagant e KG-7 Vulcan), mentre Cronen Osprey (8°) e ISO Nightshade (9°), colpiti dal nerf del 2 dicembre, scendono in fascia A. Stesse 23 armi; build Battle Royale invariate. Hyeon Burst ancora solo con build Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "16 NOV · MW4 PATCH",
       "text": "Aggiornamento MW4 del 16 novembre: danno da impatto della Drill Charge dalla distanza ridotto del 75% (invariato a corta distanza), tablet di puntamento Crossfire allineato al bombardamento in arrivo, fine corretta dell’evento Joint Fire (24 ore ogni venerdì della Stagione 1); in DMZ ricompense in denaro delle piastrine Tenente a tutta la squadra e zoom della minimappa di UAV Upgrade Pro da 3x a 1,5x. Nessuna modifica di bilanciamento armi; Infinity Ward indaga sul reset delle classi.",
       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
-    },
-    {
-      "tag": "16 NOV · WARZONE PATCH",
-      "text": "Aggiornamento Warzone del 16 novembre, solo correzioni: serie di vittorie in Grinding for Royalty, cerchi finali sull’acqua a Hajin, notifiche delle ricompense a metà partita, Ground Ops Safe Crack su Zodiac e segni di completamento delle sfide. Nessuna modifica di bilanciamento armi.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes"
     }
   ],
   "news": {
@@ -299,11 +299,11 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 04 DIC 2026",
-    "checked": "04 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 06 DIC 2026",
+    "checked": "06 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 4 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "04 DIC 2026",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 6 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "06 DIC 2026",
     "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 4 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
