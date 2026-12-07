@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 46,
+  "release": 47,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "07 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 7 dicembre: entra il nuovo fucile a pompa JAK 12 (pass evento War on Christmas) al 13° posto, in fascia A (6° a corta distanza). Scivolano di un posto le armi dalla 13ª in giù; il Rezi 12 esce dalle prime 23. Tier Meta invariato a sette armi (Axion, CSG-35, Han 86, PPSh-41, Wz.55 Striga, Mosin-Nagant, KG-7 Vulcan). Il JAK 12 non ha ancora una build Warzone; Hyeon Burst sempre solo con build Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "06 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 6 dicembre: classifica Battle Royale invariata rispetto al 4 dicembre (stesse 23 armi e stesso ordine: Axion, CSG-35, Han 86, PPSh-41 e Wz.55 Striga in testa; tier Meta a sette armi). Nessuna build Battle Royale nuova; l’Hyeon Burst ha ancora solo la build Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "18 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 18 novembre: le prime 23 armi restano nello stesso ordine, con le stesse cinque nel tier Meta (Cronen Osprey, Iso Nightshade, Han 86, Wz.55 Striga, Mosin-Nagant). Cambiano le posizioni per ruolo: il Mosin-Nagant passa tra le armi a lunga distanza (3°) e il KG-7 Vulcan diventa il 1° cecchino. Le 21 build Battle Royale pubblicate sono invariate; mancano ancora Hyeon Burst (solo build Apex) e Cronen Squall (dati incompleti). Classifica e build indipendenti, non ufficiali Activision.",
       "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "16 NOV · MW4 PATCH",
-      "text": "Aggiornamento MW4 del 16 novembre: danno da impatto della Drill Charge dalla distanza ridotto del 75% (invariato a corta distanza), tablet di puntamento Crossfire allineato al bombardamento in arrivo, fine corretta dell’evento Joint Fire (24 ore ogni venerdì della Stagione 1); in DMZ ricompense in denaro delle piastrine Tenente a tutta la squadra e zoom della minimappa di UAV Upgrade Pro da 3x a 1,5x. Nessuna modifica di bilanciamento armi; Infinity Ward indaga sul reset delle classi.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
     }
   ],
   "news": {
@@ -299,11 +299,11 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 06 DIC 2026",
-    "checked": "06 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 07 DIC 2026",
+    "checked": "07 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 6 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22; manca solo l’Hyeon Burst (solo build Apex), che arriva con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "06 DIC 2026",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 7 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 21; mancano l’Hyeon Burst (solo build Apex) e il nuovo JAK 12 (ancora senza build Warzone), che arrivano con il controllo giornaliero. Alcune armi hanno più build Battle Royale (per ora il Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "07 DIC 2026",
     "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 4 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
@@ -321,6 +321,7 @@
       "KASTOV 762",
       "VEL 46",
       "M4",
+      "JAK 12",
       "PATRIOT XMR",
       "X-58 NYX",
       "ASTAROTH .57",
@@ -330,8 +331,7 @@
       "APOC-338",
       "ODEN",
       "TYPE 73",
-      "KRAIT P68",
-      "REZI 12"
+      "KRAIT P68"
     ],
     "roleRanks": {
       "AXION": 1,
@@ -346,8 +346,9 @@
       "KASTOV 762": 4,
       "VEL 46": 5,
       "M4": 5,
+      "JAK 12": 6,
       "PATRIOT XMR": 6,
-      "X-58 NYX": 6,
+      "X-58 NYX": 7,
       "ASTAROTH .57": 3,
       "HYEON BURST": 7,
       "CRONEN SQUALL": 8,
@@ -355,8 +356,7 @@
       "APOC-338": 10,
       "ODEN": 11,
       "TYPE 73": 12,
-      "KRAIT P68": 7,
-      "REZI 12": 8
+      "KRAIT P68": 8
     },
     "builds": [
       {
@@ -864,7 +864,7 @@
       },
       {
         "name": "PATRIOT XMR",
-        "rank": 13,
+        "rank": 14,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
@@ -903,7 +903,7 @@
       },
       {
         "name": "X-58 NYX",
-        "rank": 14,
+        "rank": 15,
         "tier": "A",
         "category": "MITRAGLIETTA",
         "role": "CORTA DISTANZA",
@@ -942,7 +942,7 @@
       },
       {
         "name": "ASTAROTH .57",
-        "rank": 15,
+        "rank": 16,
         "tier": "A",
         "category": "FUCILE DI PRECISIONE",
         "role": "LUNGA DISTANZA",
@@ -981,7 +981,7 @@
       },
       {
         "name": "CRONEN SQUALL",
-        "rank": 17,
+        "rank": 18,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
@@ -1020,7 +1020,7 @@
       },
       {
         "name": "FINN LMG",
-        "rank": 18,
+        "rank": 19,
         "tier": "A",
         "category": "MITRAGLIATRICE LEGGERA",
         "role": "LUNGA DISTANZA",
@@ -1059,7 +1059,7 @@
       },
       {
         "name": "APOC-338",
-        "rank": 19,
+        "rank": 20,
         "tier": "A",
         "category": "MITRAGLIATRICE LEGGERA",
         "role": "LUNGA DISTANZA",
@@ -1098,7 +1098,7 @@
       },
       {
         "name": "ODEN",
-        "rank": 20,
+        "rank": 21,
         "tier": "A",
         "category": "FUCILE D'ASSALTO",
         "role": "LUNGA DISTANZA",
@@ -1137,7 +1137,7 @@
       },
       {
         "name": "TYPE 73",
-        "rank": 21,
+        "rank": 22,
         "tier": "A",
         "category": "MITRAGLIATRICE LEGGERA",
         "role": "LUNGA DISTANZA",
@@ -1176,7 +1176,7 @@
       },
       {
         "name": "KRAIT P68",
-        "rank": 22,
+        "rank": 23,
         "tier": "A",
         "category": "PISTOLA",
         "role": "CORTA DISTANZA",
@@ -1210,45 +1210,6 @@
             "slot": "AZIONE GRILLETTO",
             "name": "P68 Tapper 9",
             "unlock": "Livello 32"
-          }
-        ]
-      },
-      {
-        "name": "REZI 12",
-        "rank": 23,
-        "tier": "A",
-        "category": "FUCILE A POMPA",
-        "role": "CORTA DISTANZA",
-        "buildType": "Corta distanza",
-        "origin": "MW4",
-        "maxLevel": "60",
-        "updated": "06 NOV 2026",
-        "note": "Build Warzone Battle Royale consigliata da WZStats (creata il 6 novembre 2026). Livelli arma come indicati dalla fonte.",
-        "attachments": [
-          {
-            "slot": "VOLATA",
-            "name": "Haebang Bulsae-10",
-            "unlock": "Livello 28"
-          },
-          {
-            "slot": "CANNA",
-            "name": "Haebang 635R-7",
-            "unlock": "Livello 26"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "Calcio rimosso",
-            "unlock": "Livello 18"
-          },
-          {
-            "slot": "LASER",
-            "name": "Laser Pulse-MW",
-            "unlock": "Livello 48"
-          },
-          {
-            "slot": "MUNIZIONI",
-            "name": "12G Slug Rounds",
-            "unlock": "Livello 10"
           }
         ]
       }
