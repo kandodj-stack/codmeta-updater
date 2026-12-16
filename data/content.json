@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 49,
+  "release": 50,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "16 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 16 dicembre: classifica Battle Royale invariata rispetto all’11 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sette armi con Axion, CSG-35, Han 86, PPSh-41, Wz.55 Striga, Mosin-Nagant e KG-7 Vulcan). Build Battle Royale ricontrollate: nessuna modifica. JAK 12 ancora senza build Warzone, Hyeon Burst solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "11 DIC · WARZONE",
       "text": "Meta Warzone WZStats dell’11 dicembre: classifica Battle Royale invariata rispetto al 7 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sette armi con Axion, CSG-35, Han 86, PPSh-41, Wz.55 Striga, Mosin-Nagant e KG-7 Vulcan). Cambiano tre build: nuova variante «Supporto cecchino» del Cronen Osprey (FSS IS40, caricatore da 60 colpi, A56 Stout), ISO Nightshade con laser Schlager Visiv-5, livelli di sblocco aggiornati per ISO Nightshade e VEL 46. JAK 12 ancora senza build Warzone, Hyeon Burst solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "21 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 21 novembre: le prime 23 armi restano nello stesso ordine, con le stesse cinque nel tier Meta (Cronen Osprey, Iso Nightshade, Han 86, Wz.55 Striga, Mosin-Nagant) e le stesse posizioni per ruolo. Le 21 build Battle Royale pubblicate, compresa la variante «Supporto cecchino» del Cronen Osprey, hanno gli stessi accessori; mancano ancora Hyeon Burst (solo build Apex) e Cronen Squall (dati incompleti). Classifica e build indipendenti, non ufficiali Activision.",
       "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "19 NOV · MW4 PATCH",
-      "text": "Aggiornamento MW4 del 19 novembre, Multigiocatore: più portata e letalità per le armi automatiche e nerf del Mosin-Nagant (danno massimo 95→91, danno minimo 60→68, portata del danno massimo da 14,99 a 43,18 m). Ritocchi a M4, Cronen Squall, Oden, Patriot XMR, Hyeon Burst, Kastov 762, CSG-35, ISO Nightshade, PPSh-41, X-58 Nyx, FiNN LMG, Type 73 e Rezi 12 (proiettile esplosivo). Nuovo evento War Chest in DMZ.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
     }
   ],
   "news": {
@@ -299,12 +299,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 11 DIC 2026",
-    "checked": "11 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 16 DIC 2026",
+    "checked": "16 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 11 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 21; mancano l’Hyeon Burst (solo build Apex) e il nuovo JAK 12 (ancora senza build Warzone), che arrivano con il controllo giornaliero. Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "11 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 11 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 16 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sette armi sono nel tier Meta, le altre sedici in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 21; mancano l’Hyeon Burst (solo build Apex) e il nuovo JAK 12 (ancora senza build Warzone), che arrivano con il controllo giornaliero. Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "16 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 16 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
