@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 52,
+  "release": 53,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "22 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 22 dicembre: classifica Battle Royale invariata rispetto al 19 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Cambia la build Battle Royale del Type 73: ottica Cronen R808, canna SA Sentinel 30.4\" e impugnatura Bruen Renegade. Le altre build sono invariate; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it/best-loadouts/type-73-mw4"
+    },
     {
       "tag": "19 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 19 dicembre: classifica Battle Royale invariata rispetto al 18 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Arriva la build Battle Royale del JAK 12 (FTAC LTS-707, XRK REV-1200, tamburo da 30 colpi) e cambia quella della FiNN LMG (Cronen R808, silenziatore EXP V-TAC, canna TT Seongun 508 mm). Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "26 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 26 novembre: il KG-7 Vulcan sale nel tier Meta (6°), che ora ha sei armi; l’Axion passa davanti all’X-58 Nyx (11° e 12°) e il Mosin-Nagant è ora primo tra i cecchini, davanti a KG-7 Vulcan, Astaroth .57 e Signal 50. Build Battle Royale non ancora ricontrollate. Classifica indipendente, non ufficiale Activision.",
       "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "25 NOV · WARZONE / MW4",
-      "text": "Build WZStats aggiornate il 25 novembre: la build Battle Royale dell’Axion ora usa il calcio TA Harrow al posto dell’impugnatura FSS TAC90; in Multigiocatore MW4 l’Axion resta «Versatile» ma WZStats ha tolto le varianti Mobility e Low Recoil. Classifiche Warzone (21 novembre) e MW4 (25 novembre) invariate. Classifiche e build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it/best-loadouts/axion-mw4"
     }
   ],
   "news": {
@@ -303,12 +303,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 19 DIC 2026",
-    "checked": "19 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 22 DIC 2026",
+    "checked": "22 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 19 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "19 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 19 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 22 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "22 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 22 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
@@ -1222,13 +1222,13 @@
         "buildType": "Lunga distanza",
         "origin": "MW4",
         "maxLevel": "65",
-        "updated": "23 NOV 2026",
-        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats (aggiornata il 23 novembre 2026, pubblicata sul sito il 30 novembre, quando il Type 73 è entrato nella classifica). Livelli arma come indicati dalla fonte.",
+        "updated": "22 DIC 2026",
+        "note": "Build Warzone Battle Royale «Lunga distanza» consigliata da WZStats, cambiata il 22 dicembre 2026 (ottica Cronen R808, canna SA Sentinel 30.4\" e impugnatura Bruen Renegade al posto di ottica SZ Helios, canna Haebang ET-9D e calcio FTAC RZRO; la pagina non mostra la data di creazione). Livelli arma come indicati dalla fonte.",
         "attachments": [
           {
             "slot": "OTTICA",
-            "name": "SZ Helios olografico",
-            "unlock": "Livello 45"
+            "name": "Cronen R808",
+            "unlock": "Livello 55"
           },
           {
             "slot": "VOLATA",
@@ -1237,18 +1237,18 @@
           },
           {
             "slot": "CANNA",
-            "name": "Haebang ET-9D 772 mm",
-            "unlock": "Livello 37"
+            "name": "SA Sentinel 30.4\"",
+            "unlock": "Livello 30"
+          },
+          {
+            "slot": "SOTTOCANNA",
+            "name": "Impugnatura Bruen Renegade",
+            "unlock": "Livello 50"
           },
           {
             "slot": "IMPUGNATURA",
             "name": "Impugnatura Assault-L5",
             "unlock": "Livello 44"
-          },
-          {
-            "slot": "CALCIO",
-            "name": "FTAC RZRO Stock",
-            "unlock": "Livello 22"
           }
         ]
       },
