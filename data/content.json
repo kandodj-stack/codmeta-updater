@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 54,
+  "release": 55,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "25 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 25 dicembre: classifica Battle Royale invariata rispetto al 24 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "24 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 24 dicembre: classifica Battle Royale invariata rispetto al 22 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -98,11 +103,6 @@
     {
       "tag": "29 NOV · WARZONE",
       "text": "Meta Warzone WZStats del 29 novembre: classifica Battle Royale invariata (stesse 23 armi, stesse sei nel tier Meta, stesse posizioni per ruolo). Cambiano le build Battle Royale di Wz.55 Striga (compensatore Full Port, impugnatura Matuzek 532-L e calcio essenziale al posto di RX-5 Overstrike, EXP Narrow-Lite e laser) e PPSh-41 (canna TT Banseok-24N e impugnatura Mire-50 Tac al posto di FSS TAC90 e laser). Hyeon Burst ancora solo con build Apex. Classifica e build indipendenti, non ufficiali Activision.",
-      "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "27 NOV · WARZONE / MW4",
-      "text": "Build WZStats ricontrollate il 27 novembre: nuova build Battle Royale del Cronen Squall (Lunga distanza) e build Warzone cambiate per Cronen Osprey (anche la variante «Supporto cecchino»), KG-7 Vulcan (ora «Cecchino»), Patriot XMR, PPSh-41, X-58 Nyx, Wz.55 Striga e APOC-338. In Multigiocatore MW4 cambiano le stesse armi e spariscono le varianti di KG-7 Vulcan, Patriot XMR, PPSh-41, X-58 Nyx e Wz.55 Striga. Classifiche invariate. Build indipendenti, non ufficiali Activision.",
       "url": "https://wzstats.gg/it"
     }
   ],
@@ -303,12 +303,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 24 DIC 2026",
-    "checked": "24 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 25 DIC 2026",
+    "checked": "25 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 24 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "24 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 24 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 25 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "25 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 25 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
