@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 58,
+  "release": 59,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "31 DIC · WARZONE",
+      "text": "Meta Warzone WZStats del 31 dicembre: classifica Battle Royale invariata rispetto al 30 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "30 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 30 dicembre: classifica Battle Royale invariata rispetto al 29 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "02 DIC · WARZONE PATCH",
       "text": "Note ufficiali Raven del 2 dicembre per la Stagione 1 Reloaded di Warzone: nerf a Cronen Osprey e ISO Nightshade, Wz.55 Striga leggermente ridimensionata; più portata e meno rinculo per Axion, PPSh-41 e CSG-35, meno rinculo per Patriot XMR; mira più rapida per Astaroth .57 e KG-7 Vulcan. Nuovi JAK 12 e ZLR Talonhawk con il pass evento War on Christmas.",
       "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
-    },
-    {
-      "tag": "02 DIC · MW4 PATCH",
-      "text": "Stagione 1 Reloaded di Modern Warfare 4 (note ufficiali del 2 dicembre): mappe 6v6 Ministry e Overflow, modalità Counter Attack, fucile a pompa JAK 12, ascia ZLR Talonhawk e Apex M16 per l’M4 con il pass evento War on Christmas. In Multigiocatore più portata per Axion, Hyeon Burst, CSG-35, X-58 Nyx e Rezi 12; Mosin-Nagant e Oris 8.6 con meno portata.",
-      "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
     }
   ],
   "news": {
@@ -303,12 +303,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 30 DIC 2026",
-    "checked": "30 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 31 DIC 2026",
+    "checked": "31 DIC 2026 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 30 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "30 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 30 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 31 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "31 DIC 2026",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 31 DICEMBRE",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
