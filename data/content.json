@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "release": 59,
+  "release": 60,
   "header": {
     "liveStatus": "STAGIONE 1 · MW4 + WARZONE · DAL 06.11"
   },
   "ticker": [
+    {
+      "tag": "01 GEN · WARZONE",
+      "text": "Meta Warzone WZStats del 1 gennaio 2027: classifica Battle Royale invariata rispetto al 31 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
+      "url": "https://wzstats.gg/it"
+    },
     {
       "tag": "31 DIC · WARZONE",
       "text": "Meta Warzone WZStats del 31 dicembre: classifica Battle Royale invariata rispetto al 30 dicembre (stesse 23 armi, stesso ordine e stesse posizioni per ruolo; tier Meta a sei armi). Build Battle Royale ricontrollate: nessuna modifica; Hyeon Burst sempre solo Apex. Classifica e build indipendenti, non ufficiali Activision.",
@@ -99,11 +104,6 @@
       "tag": "03 DIC · WARZONE / MW4",
       "text": "Build WZStats ricontrollate il 3 dicembre, dopo la Stagione 1 Reloaded: classifica Warzone (2 dicembre) e classifica Multigiocatore MW4 (3 dicembre) invariate. Warzone: nuova build Battle Royale dell’APOC-338 (ottica Locus PX3 alternabile e impugnatura Bruen Renegade al posto di SZ Helios e calcio EXP ARC-7); livelli aggiornati per Astaroth .57, Oden e Krait P68. MW4 Multigiocatore: nuova build dell’APOC-338 (SZ Prima-4 Dot e calcio EXP Exodus-338), Hyeon Burst con la build «Non Apex» al posto della «Burst», livelli aggiornati per l’Astaroth .57. Hyeon Burst in Warzone ancora solo con build Apex. Classifiche e build indipendenti, non ufficiali Activision.",
       "url": "https://wzstats.gg/it"
-    },
-    {
-      "tag": "02 DIC · WARZONE PATCH",
-      "text": "Note ufficiali Raven del 2 dicembre per la Stagione 1 Reloaded di Warzone: nerf a Cronen Osprey e ISO Nightshade, Wz.55 Striga leggermente ridimensionata; più portata e meno rinculo per Axion, PPSh-41 e CSG-35, meno rinculo per Patriot XMR; mira più rapida per Astaroth .57 e KG-7 Vulcan. Nuovi JAK 12 e ZLR Talonhawk con il pass evento War on Christmas.",
-      "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"
     }
   ],
   "news": {
@@ -303,12 +303,12 @@
     ]
   },
   "warzone": {
-    "status": "META WZSTATS STAGIONE 1 · 31 DIC 2026",
-    "checked": "31 DIC 2026 · CLASSIFICA",
+    "status": "META WZSTATS STAGIONE 1 · 01 GEN 2027",
+    "checked": "01 GEN 2027 · CLASSIFICA",
     "sourceUrl": "https://wzstats.gg/it",
-    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 31 dicembre 2026 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
-    "currentBuildDate": "31 DIC 2026",
-    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 31 DICEMBRE",
+    "intro": "Warzone è il gioco predefinito. Ordine meta: WZStats, 1 gennaio 2027 (valutazione indipendente, non ufficiale Activision): classifica della Stagione 1, con le armi di Modern Warfare 4. Il numero a sinistra è la posizione nella classifica generale. Le prime sei armi sono nel tier Meta, le altre diciassette in fascia A; le armi di Black Ops 7, ora Legacy con build predefinite, sono scese in fascia B. WZStats sta pubblicando le build Warzone un po’ alla volta: ora ce ne sono 22, compresa quella del nuovo JAK 12; manca solo l’Hyeon Burst (solo build Apex). Alcune armi hanno più build Battle Royale (Axion e Cronen Osprey: «Lunga distanza» e «Supporto cecchino»): si sceglie dalla scheda dell’arma o con il filtro «Ruolo build» sopra la classifica.",
+    "currentBuildDate": "01 GEN 2027",
+    "currentBuildLabel": "BUILD WZSTATS · VERIFICATA 1 GENNAIO",
     "ratingLabel": "Valutazione WZStats · 15 novembre 2026",
     "pendingReview": [],
     "pendingLabel": "Valutazione in sospeso dopo il nerf del 30 settembre",
